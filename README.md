@@ -90,11 +90,3 @@ GitHub: [RitikaChauhan1](https://github.com/RitikaChauhan1)
 
 This project is free for educational and learning purposes.
 
-```
-
----
-
-✅ **Instructions:**  
-Copy everything above ⬆️ into a file named **`README.md`** inside your project folder (or directly on GitHub).  
-GitHub will automatically display it in a clean, formatted style.
-```
